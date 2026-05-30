@@ -1,0 +1,9 @@
+# Node modules
+node_modules/
+
+# Guideline source photos (local private assets)
+guidelines/
+guidelines/Living_Green/
+
+# Future project asset folder to be created by the team
+Eco-alchemy_assets/
