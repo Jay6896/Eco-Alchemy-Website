@@ -1,0 +1,38 @@
+export const guidelineAsset = (relativePath: string) =>
+  new URL(`../../../guidelines/${relativePath}`, import.meta.url).href;
+
+export const ecoAssets = {
+  heroTunnel: "/eco-assets/hero-tunnel.jpg",
+  // Home-specific assets (do not change other pages' defaults)
+  heroHome: "/eco-assets/IMG_0211.JPG",
+  contributorsHome: "/eco-assets/IMG_0050 (1).jpg",
+  bottlesHome: "/eco-assets/plastic_bottles.png",
+  partnersHome: "/eco-assets/IMGM4601.JPG",
+  growingHome: "/eco-assets/IMG_0220.JPG",
+  aboutPeople: "/eco-assets/people_beside_bottles.png",
+  missionAwarenessHome: "/eco-assets/IMG_0242.JPG",
+  aboutTunnel: "/eco-assets/about-tunnel.jpg",
+  aboutDetail: "/eco-assets/about-detail.jpg",
+  stats1: "/eco-assets/stats-1.jpg",
+  stats2: "/eco-assets/stats-2.jpg",
+  stats3: "/eco-assets/stats-3.jpg",
+  stats4: "/eco-assets/stats-4.jpg",
+  featureAwareness: "/eco-assets/feature-awareness.jpg",
+  featurePractice: "/eco-assets/feature-practice.jpg",
+  featureCommunity: "/eco-assets/feature-community.jpg",
+  newsBanner: "/eco-assets/about-detail.jpg",
+  galleryHero: "/eco-assets/hero-tunnel.jpg",
+  galleryTunnel1: "/eco-assets/gallery-1.jpg",
+  galleryTunnel2: "/eco-assets/gallery-2.jpg",
+  galleryBuild1: "/eco-assets/gallery-3.jpg",
+  galleryBuild2: "/eco-assets/stats-2.jpg",
+  galleryTeam: "/eco-assets/gallery-6.jpg",
+  galleryLaunch: "/eco-assets/gallery-6.jpg",
+  galleryLaunch2: "/eco-assets/gallery-7.jpg",
+  galleryAward: "/eco-assets/gallery-award.jpg",
+  sponsorHero: "/eco-assets/sponsor-hero.jpg",
+  sponsorPartner1: "/eco-assets/sponsor-1.jpg",
+  sponsorPartner2: "/eco-assets/sponsor-2.jpg",
+  sponsorPartner3: "/eco-assets/sponsor-3.jpg",
+  sponsorPartner4: "/eco-assets/sponsor-4.jpg",
+};
