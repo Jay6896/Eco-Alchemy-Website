@@ -19,7 +19,7 @@ export const ecoAssets = {
   stats4: "/eco-assets/stats-4.jpg",
   featureAwareness: "/eco-assets/feature-awareness.jpg",
   featurePractice: "/eco-assets/feature-practice.jpg",
-  featureCommunity: "/eco-assets/feature-community.jpg",
+  featureCommunity: "/eco-assets/IMG_0040.jpg",
   newsBanner: "/eco-assets/about-detail.jpg",
   galleryHero: "/eco-assets/hero-tunnel.jpg",
   galleryTunnel1: "/eco-assets/gallery-1.jpg",
@@ -35,4 +35,9 @@ export const ecoAssets = {
   sponsorPartner2: "/eco-assets/sponsor-2.jpg",
   sponsorPartner3: "/eco-assets/sponsor-3.jpg",
   sponsorPartner4: "/eco-assets/sponsor-4.jpg",
+  visitorReached: "/eco-assets/20260122_0036.jpg",
+  environmentalImpact: "/eco-assets/IMG_9412.jpg",
+  institunionalImpact: "/eco-assets/IMGM4566.JPG",
+  identifyProblem: "/eco-assets/IMG_0017 (1).jpg",
+  sortPlastic: "/eco-assets/IMG_0197.JPG",
 };
