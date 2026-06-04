@@ -57,25 +57,50 @@ export function About() {
 
   const leadership = [
     {
-      name: "Project Lead",
-      role: "Living Green Club President",
+      name: "Raluchukwu Chukwurah",
+      role: "Project Lead",
       contribution: "Overall project coordination and vision",
     },
     {
-      name: "Design Coordinator",
-      role: "Art & Architecture Lead",
-      contribution: "Tunnel design and aesthetic direction",
+      name: "Enuma Bosah",
+      role: "Finance Lead",
+      contribution: "Financial and monetary direction",
     },
     {
-      name: "Sustainability Director",
-      role: "Environmental Specialist",
-      contribution: "Material sourcing and eco-standards",
+      name: "Mayowa Oluyoye",
+      role: "Creative Lead",
+      contribution: "Overall creative vision",
     },
     {
-      name: "Community Manager",
-      role: "Outreach & Engagement",
-      contribution: "Volunteer coordination and partnerships",
+      name: "Ibukunoluwa Afolabi",
+      role: "Logistics Lead",
+      contribution: "Logistics facilitation and management",
     },
+    {
+      name: "Samuel Oyefusi",
+      role: "External Relations Lead",
+      contribution: "Handling of external and public relations",
+    },
+    {
+      name: "Henry Nwachukwu",
+      role: "Communications Lead",
+      contribution: "Communication facilitation and management",
+    },
+    {
+      name: "Christabel Ugwumadu",
+      role: "Events Planning Lead",
+      contribution: "Planning and coordination of events",
+    },   
+    {
+      name: "Dr. Jess Castellote",
+      role: "Project Supervisor",
+      contribution: "Director, YSMA",
+    },
+    {
+      name: "Dr. Anthony Okoeguale",
+      role: "Project Supervisor",
+      contribution: "Club advisor",
+    }, 
   ];
 
   const mergedTeamSupport = [
@@ -104,7 +129,7 @@ export function About() {
     {
       quote:
         "This installation isn't just art; it's an urgent conversation starter. It makes environmental responsibility tangible for our youth.",
-      author: "Local Environmental Activist",
+      author: "University Staff Member",
     },
     {
       quote:
