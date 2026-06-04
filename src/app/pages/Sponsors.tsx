@@ -59,8 +59,7 @@ export function Sponsors() {
 
   const contactMethods = [
     { icon: Mail, title: "Email Us", detail: "livinggreenclub@pau.edu.ng", link: "mailto:livinggreenclub@pau.edu.ng" },
-    { icon: Phone, title: "Call Us", detail: "+234 XXX XXX XXXX", link: "tel:+234XXXXXXXXXX" },
-    { icon: MapPin, title: "Visit Us", detail: "Pan-Atlantic University, Lagos, Nigeria", link: "#" },
+    { icon: MapPin, title: "Visit Us", detail: "Pan-Atlantic University, Lagos", link: "#" },
   ];
 
   return (
